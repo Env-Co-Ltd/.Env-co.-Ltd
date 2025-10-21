@@ -63,7 +63,7 @@ export default function StaffClient() {
                 <Mail className="h-5 w-5 text-teal-600 mr-3 mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-medium text-gray-700 mb-2">連絡先</h3>
-                  <p className="text-gray-600 text-sm">rei@dot-env.co.jp</p>
+                  {/* <p className="text-gray-600 text-sm">n-arei@dot-env.co.jp</p> */}
                 </div>
               </div>
             </div>
@@ -97,7 +97,7 @@ export default function StaffClient() {
                 <Mail className="h-5 w-5 text-teal-600 mr-3 mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-medium text-gray-700 mb-2">連絡先</h3>
-                  <p className="text-gray-600 text-sm">mirei@dot-env.co.jp</p>
+                  <p className="text-gray-600 text-sm">k-mirei@dot-env.co.jp</p>
                 </div>
               </div>
             </div>
