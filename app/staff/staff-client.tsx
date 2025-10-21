@@ -114,6 +114,11 @@ export default function StaffClient() {
                 <span className="text-gray-600">029-350-5872</span>
               </div>
               <div className="flex items-center justify-center">
+                <Phone className="h-6 w-6 text-teal-600 mr-3" />
+                <span className="text-gray-600">080-1206-9191(直通）</span>
+              </div>
+
+              <div className="flex items-center justify-center">
                 <Mail className="h-6 w-6 text-teal-600 mr-3" />
                 <span className="text-gray-600">info@dot-env.co.jp</span>
               </div>
