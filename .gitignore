@@ -36,3 +36,8 @@ next-env.d.ts
 
 # backup files
 .neurolint-backups/
+
+# legacy project files with security vulnerabilities
+project/react-basic/yarn.lock
+**/composer.lock
+**/PHPMailer-master/
