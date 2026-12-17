@@ -13,11 +13,10 @@ export const metadata: Metadata = {
     default: 'Env Co., Ltd - Beyond Digital to the Era of Spirit',
     template: '%s | Env Co., Ltd'
   },
-  description: 'Env Co., Ltdは最新技術を活用したソフトウェア開発、人材育成、福祉サービスを提供。AIX-WEB（ホームページ制作）、TEATE（福祉・介護支援）、業務システム開発など、お客様のニーズに最適化したソリューションを提供します。',
+  description: 'Env Co., Ltdは最新技術を活用したソフトウェア開発、人材育成、福祉サービスを提供。TEATE（福祉・介護支援）、業務システム開発など、お客様のニーズに最適化したソリューションを提供します。',
   keywords: [
     'ソフトウェア開発',
     'ホームページ制作',
-    'AIX-WEB',
     'TEATE',
     '福祉システム',
     '介護支援',
@@ -50,7 +49,7 @@ export const metadata: Metadata = {
     locale: 'ja_JP',
     url: '/',
     title: 'Env Co., Ltd - Beyond Digital to the Era of Spirit',
-    description: 'Env Co., Ltdは最新技術を活用したソフトウェア開発、人材育成、福祉サービスを提供。AIX-WEB、TEATE、業務システム開発など、お客様のニーズに最適化したソリューションを提供します。',
+    description: 'Env Co., Ltdは最新技術を活用したソフトウェア開発、人材育成、福祉サービスを提供。TEATE、業務システム開発など、お客様のニーズに最適化したソリューションを提供します。',
     images: [
       {
         url: '/logo2.png',
@@ -64,7 +63,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Env Co., Ltd - Beyond Digital to the Era of Spirit',
-    description: 'Env Co., Ltdは最新技術を活用したソフトウェア開発、人材育成、福祉サービスを提供。AIX-WEB、TEATE、業務システム開発など、お客様のニーズに最適化したソリューションを提供します。',
+    description: 'Env Co., Ltdは最新技術を活用したソフトウェア開発、人材育成、福祉サービスを提供。TEATE、業務システム開発など、お客様のニーズに最適化したソリューションを提供します。',
     images: ['/logo2.png'],
     creator: '@env_co_ltd',
   },
@@ -97,7 +96,6 @@ export default function RootLayout({
     "url": process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000",
     "logo": `${process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000"}/logo2.png`,
     "sameAs": [
-      "https://aix-web.dot-env.co.jp/",
       "https://teate.help/"
     ],
     "contactPoint": {
@@ -111,12 +109,6 @@ export default function RootLayout({
     },
     "foundingDate": "2024",
     "services": [
-      {
-        "@type": "Service",
-        "name": "AIX-WEB",
-        "description": "AI × プロで5万円のホームページ制作",
-        "url": "https://aix-web.dot-env.co.jp/"
-      },
       {
         "@type": "Service", 
         "name": "TEATE",

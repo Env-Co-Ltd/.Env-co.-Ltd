@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'お問い合わせ',
-  description: 'Env Co., Ltdへのお問い合わせページ。サービスについてのご質問やお見積りのご依頼など、お気軽にお問い合わせください。電話：029-350-5872、所在地：茨城県水戸市見川町。',
+  description: 'Env Co., Ltdへのお問い合わせページ。サービスについてのご質問やお見積りのご依頼など、お気軽にお問い合わせください。電話：090-6181-0277、所在地：茨城県水戸市。',
   keywords: [
     'お問い合わせ',
     '見積り依頼',
@@ -14,7 +14,6 @@ export const metadata: Metadata = {
     '茨城県',
     'ソフトウェア開発相談',
     'ホームページ制作相談',
-    'AIX-WEB相談',
     'TEATE相談',
     '業務システム開発相談'
   ],
@@ -52,25 +51,35 @@ export default function ContactPage() {
                     <MapPin className="h-6 w-6 text-teal-600 mr-3 mt-1" />
                     <div>
                       <p className="font-medium">所在地</p>
-                      <p className="text-gray-600">
-                        〒310-0913
-                        <br />
-                        茨城県水戸市見川町1780-12
-                      </p>
+                      <p className="text-gray-600">茨城県水戸市</p>
                     </div>
                   </div>
                   <div className="flex items-start">
                     <Phone className="h-6 w-6 text-teal-600 mr-3 mt-1" />
                     <div>
                       <p className="font-medium">電話番号</p>
-                      <p className="text-gray-600"><a href="tel:029-350-5872">029-350-5872</a></p>
+                      <p className="text-gray-600">
+                        <a
+                          href="tel:090-6181-0277"
+                          className="hover:text-teal-600 hover:underline transition-colors"
+                        >
+                          090-6181-0277
+                        </a>
+                      </p>
                     </div>
                   </div>
                   <div className="flex items-start">
                     <Mail className="h-6 w-6 text-teal-600 mr-3 mt-1" />
                     <div>
                       <p className="font-medium">メールアドレス</p>
-                      <p className="text-gray-600"><a href="mailto:info@dot-env.co.jp">info@dot-env.co.jp</a></p>
+                      <p className="text-gray-600">
+                        <a
+                          href="mailto:info@dot-env.co.jp"
+                          className="hover:text-teal-600 hover:underline transition-colors"
+                        >
+                          info@dot-env.co.jp
+                        </a>
+                      </p>
                     </div>
                   </div>
                 </div>

@@ -1,13 +1,12 @@
-import { ArrowRight, Code, Users, Heart, PenTool, Globe, Zap, Shield, Search, Smartphone, Clock } from "lucide-react";
+import { ArrowRight, Code, Users, Heart, PenTool } from "lucide-react";
 import Link from "next/link";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'サービス一覧',
-  description: 'Env Co., Ltdのサービス一覧。AIX-WEB（ホームページ制作）、TEATE（福祉・介護支援）、業務システム開発、人材育成、福祉サービスなど、最新技術を活用したソリューションを提供します。',
+  description: 'Env Co., Ltdのサービス一覧。TEATE（福祉・介護支援）、業務システム開発、人材育成、福祉サービスなど、最新技術を活用したソリューションを提供します。',
   keywords: [
     'サービス一覧',
-    'AIX-WEB',
     'TEATE',
     'ホームページ制作',
     '福祉システム',
@@ -22,13 +21,13 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: 'サービス一覧 | Env Co., Ltd',
-    description: 'Env Co., Ltdのサービス一覧。AIX-WEB、TEATE、業務システム開発、人材育成など、最新技術を活用したソリューションを提供します。',
+    description: 'Env Co., Ltdのサービス一覧。TEATE、業務システム開発、人材育成など、最新技術を活用したソリューションを提供します。',
     images: ['/services.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'サービス一覧 | Env Co., Ltd',
-    description: 'Env Co., Ltdのサービス一覧。AIX-WEB、TEATE、業務システム開発、人材育成など、最新技術を活用したソリューションを提供します。',
+    description: 'Env Co., Ltdのサービス一覧。TEATE、業務システム開発、人材育成など、最新技術を活用したソリューションを提供します。',
     images: ['/services.jpg'],
   },
 };
@@ -38,85 +37,6 @@ export default function ServicesPage() {
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white py-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-bold text-center mb-16">サービス</h1>
-
-
-
-        {/* AIX-WEB Service */}
-        <div className="mb-24" id="aix-web">
-          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl shadow-lg p-8 md:p-12">
-            <div className="flex items-center mb-6">
-              <Globe className="h-8 w-8 text-blue-600 mr-4" />
-              <h2 className="text-2xl font-semibold">AIX-WEB</h2>
-              <span className="ml-4 px-3 py-1 bg-blue-100 text-blue-800 text-sm font-medium rounded-full">
-                業界初！AI × プロの融合
-              </span>
-            </div>
-            <div className="prose prose-lg max-w-none">
-              <p className="text-gray-600 mb-6">
-                <strong>AI × プロで、5万円のホームページを。</strong><br />
-                安くても、"速く・安全で・SEOに強い" サイトを実現。最短3日・買い切り5万円でプロ品質のホームページを制作します。
-              </p>
-              
-              <div className="grid md:grid-cols-2 gap-8 mb-8">
-                <div>
-                  <h3 className="text-lg font-semibold mb-4 text-blue-800">6つの特徴</h3>
-                  <ul className="space-y-3 text-gray-600">
-                    <li className="flex items-start">
-                      <Zap className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>AI構成提案 - 業界特化型AI分析</span>
-                    </li>
-                    <li className="flex items-start">
-                      <Shield className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>セキュリティ標準装備 - 企業レベルセキュリティ</span>
-                    </li>
-                    <li className="flex items-start">
-                      <Search className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>SEO内部対策 - 検索上位表示対策</span>
-                    </li>
-                    <li className="flex items-start">
-                      <Smartphone className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>レスポンシブ対応 - 全デバイス完全対応</span>
-                    </li>
-                    <li className="flex items-start">
-                      <Clock className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>高速表示 - 超高速パフォーマンス</span>
-                    </li>
-                    <li className="flex items-start">
-                      <Code className="h-5 w-5 text-blue-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>プロ品質保証 - 人とAIの融合品質</span>
-                    </li>
-                  </ul>
-                </div>
-                <div>
-                  <h3 className="text-lg font-semibold mb-4 text-blue-800">料金プラン</h3>
-                  <div className="bg-white rounded-lg p-6 shadow-sm">
-                    <div className="text-center mb-4">
-                      <div className="text-3xl font-bold text-blue-600">¥50,000</div>
-                      <div className="text-sm text-gray-500">税込・買い切り・追加費用なし</div>
-                    </div>
-                    <ul className="space-y-2 text-sm text-gray-600">
-                      <li>• 納期：最短3〜5日</li>
-                      <li>• 技術：Next.js + Vercel + microCMS</li>
-                      <li>• サポート：1年半（軽微修正含む）</li>
-                      <li>• オプション：Googleビジネス登録等</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              
-              <div className="text-center">
-                <a 
-                  href="https://aix-web.dot-env.co.jp/" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors"
-                >
-                  AIX-WEB詳細を見る <ArrowRight className="ml-2 h-4 w-4" />
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
 
         {/* TEATE Service */}
         <div className="mb-24" id="teate">

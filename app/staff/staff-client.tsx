@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { Mail, Phone, HistoryIcon } from "lucide-react";
+import { Mail, Phone, HistoryIcon, ExternalLink } from "lucide-react";
 
 export default function StaffClient() {
   useEffect(() => {
@@ -63,7 +63,7 @@ export default function StaffClient() {
                 <Mail className="h-5 w-5 text-teal-600 mr-3 mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-medium text-gray-700 mb-2">連絡先</h3>
-                  {/* <p className="text-gray-600 text-sm">n-arei@dot-env.co.jp</p> */}
+                  <p className="text-gray-600 text-sm">info@dot-env.co.jp</p>
                 </div>
               </div>
             </div>
@@ -73,12 +73,12 @@ export default function StaffClient() {
           <div className="bg-white rounded-2xl shadow-lg p-8 fade-in-section">
             <div className="text-center mb-6">
               <img 
-                src="/mirei.jpg" 
-                alt="喜多嶋 美伶" 
+                src="/wokasiki_logo.svg" 
+                alt="ヲかしき" 
                 className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
               />
-              <h2 className="text-2xl font-semibold">喜多嶋 美伶</h2>
-              <p className="text-teal-600 font-medium">事業開発 技術担当</p>
+              <h2 className="text-2xl font-semibold">{'M×"{\u00A0\u00A0}="（ヲかしき）'}</h2>
+              <p className="text-teal-600 font-medium">事業開発 技術　協力会社</p>
             </div>
             
             <div className="space-y-4">
@@ -97,7 +97,15 @@ export default function StaffClient() {
                 <Mail className="h-5 w-5 text-teal-600 mr-3 mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-medium text-gray-700 mb-2">連絡先</h3>
-                  <p className="text-gray-600 text-sm">k-mirei@dot-env.co.jp</p>
+                  <a
+                    href="https://wokasiki.life/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-teal-600 hover:text-teal-700 hover:underline text-sm transition-colors"
+                  >
+                    <span>https://wokasiki.life/</span>
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
                 </div>
               </div>
             </div>
@@ -110,17 +118,23 @@ export default function StaffClient() {
             <h2 className="text-2xl font-semibold mb-6">会社連絡先</h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div className="flex items-center justify-center">
-                <Phone className="h-6 w-6 text-teal-600 mr-3" />
-                <span className="text-gray-600">029-350-5872</span>
-              </div>
-              <div className="flex items-center justify-center">
-                <Phone className="h-6 w-6 text-teal-600 mr-3" />
-                <span className="text-gray-600">080-1206-9191(直通）</span>
+                <a
+                  href="tel:090-6181-0277"
+                  className="inline-flex items-center text-gray-600 hover:text-teal-600 hover:underline transition-colors"
+                >
+                  <Phone className="h-6 w-6 text-teal-600 mr-3" aria-hidden="true" />
+                  <span>090-6181-0277</span>
+                </a>
               </div>
 
               <div className="flex items-center justify-center">
-                <Mail className="h-6 w-6 text-teal-600 mr-3" />
-                <span className="text-gray-600">info@dot-env.co.jp</span>
+                <a
+                  href="mailto:info@dot-env.co.jp"
+                  className="inline-flex items-center text-gray-600 hover:text-teal-600 hover:underline transition-colors"
+                >
+                  <Mail className="h-6 w-6 text-teal-600 mr-3" aria-hidden="true" />
+                  <span>info@dot-env.co.jp</span>
+                </a>
               </div>
             </div>
           </div>
